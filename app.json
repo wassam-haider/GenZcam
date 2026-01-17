@@ -29,6 +29,11 @@
     },
     "plugins": [
       "expo-splash-screen"
-    ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "cfa8f609-967c-49eb-ad92-3bfb97ce7d32"
+      }
+    }
   }
 }
